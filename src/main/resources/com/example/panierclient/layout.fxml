@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<BorderPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.panierclient.HelloController">
+    <top>
+        <Pane prefHeight="66.0" prefWidth="600.0" style="-fx-background-color: black;" BorderPane.alignment="CENTER">
+            <children>
+                <MenuBar layoutX="202.0" layoutY="23.0">
+                    <menus>
+                        <Menu mnemonicParsing="false" text="Accueil"></Menu>
+                        <Menu mnemonicParsing="false" text="Produit">
+                            <items>
+                                <MenuItem mnemonicParsing="false" text="Liste Produit" />
+                            </items>
+                        </Menu>
+                        <Menu mnemonicParsing="false" text="Categorie">
+                            <items>
+                                <MenuItem mnemonicParsing="false" text="Ajout Panier" />
+                            </items>
+                        </Menu>
+                    </menus>
+                </MenuBar>
+            </children>
+        </Pane>
+    </top>
+    <center>
+        <StackPane fx:id="stackPane"></StackPane>
+    </center>
+</BorderPane>
